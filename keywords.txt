@@ -1,0 +1,47 @@
+PRIMARY KEYWORD
+cybersecurity IAM job support
+
+SECONDARY KEYWORDS
+AWS IAM job support
+Azure AD support
+identity management support
+cloud security job support
+OAuth debugging help
+zero trust architecture support
+SIEM tuning help
+
+LONG-TAIL KEYWORDS
+real-time cybersecurity job support for engineers
+AWS IAM policy debugging help
+Azure Conditional Access troubleshooting
+OAuth 2.0 OIDC debugging help
+HashiCorp Vault Kubernetes integration
+SOC SIEM rule tuning support
+GDPR compliance implementation help
+IAM architecture support USA
+
+COUNTRY KEYWORDS
+cybersecurity job support USA
+IAM support Canada
+cloud security help UK
+GDPR compliance support Europe
+security engineer support Australia
+cybersecurity help Singapore
+
+TECHNOLOGY KEYWORDS
+AWS IAM support
+Azure Active Directory help
+Okta SAML support
+HashiCorp Vault help
+Splunk SIEM support
+Azure Sentinel help
+OWASP remediation
+JWT security debugging
+Checkov Terraform scanning
+
+LEAD-INTENT KEYWORDS
+urgent cybersecurity help
+IAM policy debugging now
+security engineer stuck on task
+same day security support
+AWS access denied fix help

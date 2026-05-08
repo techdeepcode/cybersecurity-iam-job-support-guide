@@ -1,0 +1,15 @@
+cybersecurity
+iam
+aws-iam
+azure-ad
+identity-management
+oauth
+zero-trust
+siem
+cloud-security
+it-job-support
+real-time-support
+vault
+gdpr
+soc-analyst
+remote-support
